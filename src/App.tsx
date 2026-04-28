@@ -8,17 +8,17 @@ import { Header } from './components/Header'
 const mockTodos = [
   {
     id: '1',
-    title: 'Crear proyecto con Vite/React/TypeScript',
+    title: 'Create project with Vite/React/TypeScript',
     completed: true
   },
   {
     id: '2',
-    title: 'Aprender React con TypeScript',
+    title: 'Learn React with TypeScript',
     completed: true
   },
   {
     id: '3',
-    title: 'Publicar web online',
+    title: 'Publish website online',
     completed: true
   }
 ]

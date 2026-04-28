@@ -19,7 +19,7 @@ export const Footer: React.FC<Props> = ({
   return (
     <footer className="footer">
       <span className="todo-count">
-        <strong>{activeCount} {activeCount === 1 ? 'tarea pendiente' : 'tareas pendientes'}</strong>
+        <strong>{activeCount} {activeCount === 1 ? 'task remaining' : 'tasks remaining'}</strong>
       </span>
 
       <Filters
@@ -33,7 +33,7 @@ export const Footer: React.FC<Props> = ({
             className="clear-completed"
             onClick={onClearCompleted}
           >
-            Borrar completadas
+            Clear completed
           </button>
         )
       }
